@@ -14,25 +14,25 @@
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 1,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ASCM"
+          "stock_symbol": "EGX:SDTI"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 2,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:AFDI"
+          "stock_symbol": "EGX:MENA"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 3,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:AMER"
+          "stock_symbol": "EGX:ASPI"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 4,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:COPR"
+          "stock_symbol": "EGX:EGTS"
         },
         {
           "direction_bucket": "negative_model_signal",
@@ -44,487 +44,487 @@
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 6,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:GGCC"
+          "stock_symbol": "EGX:COPR"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 7,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EGTS"
+          "stock_symbol": "EGX:MPRC"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 8,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:IFAP"
+          "stock_symbol": "EGX:ASCM"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 9,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ZEOT"
+          "stock_symbol": "EGX:KABO"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 10,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:SDTI"
+          "stock_symbol": "EGX:AMER"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 11,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:MASR"
+          "stock_symbol": "EGX:AFDI"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 12,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ASPI"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 13,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:PHDC"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 14,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:KABO"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 15,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ELSH"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 16,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:HELI"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 17,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ECAP"
+          "stock_symbol": "EGX:TMGH"
         },
         {
           "direction_bucket": "neutral_model_signal",
-          "rank_within_horizon": 18,
+          "rank_within_horizon": 13,
           "source_freshness_status": "live_observation_completed",
           "stock_symbol": "EGX:COSG"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 19,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ETRS"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 20,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:MICH"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 21,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:TMGH"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 22,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EPCO"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 23,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:APSW"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 24,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:RAYA"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 25,
+          "rank_within_horizon": 14,
           "source_freshness_status": "live_observation_completed",
           "stock_symbol": "EGX:AIH"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 26,
+          "rank_within_horizon": 15,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:NEDA"
+          "stock_symbol": "EGX:RAYA"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 27,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:HRHO"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 28,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:CSAG"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 29,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ORHD"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 30,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:MPRC"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 31,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:COMI"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 32,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EAST"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 33,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:GBCO"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 34,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:SMFR"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 35,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:CRST"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 36,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EDFM"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 37,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:SWDY"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 38,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ORWE"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 39,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EGAS"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 40,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:GSSC"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 41,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:RAKT"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 42,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EHDR"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 43,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:IRON"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 44,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:PHAR"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 45,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:UEFM"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 46,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:CCRS"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 47,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ALCN"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 48,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ELEC"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 49,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:JUFO"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 50,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ENGC"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 51,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:MENA"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 52,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:VLMR"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 53,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:WCDF"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 54,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:SCEM"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 55,
+          "rank_within_horizon": 16,
           "source_freshness_status": "live_observation_completed",
           "stock_symbol": "EGX:SVCE"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 56,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:SPIN"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 57,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ABUK"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 58,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EGAL"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 59,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EGCH"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 60,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:MBSC"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 61,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ETEL"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 62,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ODIN"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 63,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:MFSC"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 64,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:DAPH"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 65,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:POUL"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 66,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:MILS"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 67,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:GMCI"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 68,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:AMOC"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 69,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:CIEB"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 70,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:CEFM"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 71,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:OIH"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 72,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EFIC"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 73,
+          "rank_within_horizon": 17,
           "source_freshness_status": "live_observation_completed",
           "stock_symbol": "EGX:QNBE"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 74,
+          "rank_within_horizon": 18,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ACGC"
+          "stock_symbol": "EGX:GSSC"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 75,
+          "rank_within_horizon": 19,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:SAUD"
+          "stock_symbol": "EGX:EPCO"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 76,
+          "rank_within_horizon": 20,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:UNIT"
+          "stock_symbol": "EGX:EGAL"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 77,
+          "rank_within_horizon": 21,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:HELI"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 22,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:CRST"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 23,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:ORHD"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 24,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:HRHO"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 25,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:CSAG"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 26,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:GBCO"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 27,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:ECAP"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 28,
           "source_freshness_status": "live_observation_completed",
           "stock_symbol": "EGX:ADIB"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 78,
+          "rank_within_horizon": 29,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:CCAP"
+          "stock_symbol": "EGX:IFAP"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 79,
+          "rank_within_horizon": 30,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:PRCL"
+          "stock_symbol": "EGX:JUFO"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 80,
+          "rank_within_horizon": 31,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:SKPC"
+          "stock_symbol": "EGX:PHAR"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 81,
+          "rank_within_horizon": 32,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:HDBK"
+          "stock_symbol": "EGX:SPIN"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 82,
+          "rank_within_horizon": 33,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EXPA"
+          "stock_symbol": "EGX:PHDC"
+        },
+        {
+          "direction_bucket": "neutral_model_signal",
+          "rank_within_horizon": 34,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:ENGC"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 83,
+          "rank_within_horizon": 35,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:RTVC"
+          "stock_symbol": "EGX:SMFR"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 84,
+          "rank_within_horizon": 36,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:OCDI"
+          "stock_symbol": "EGX:MFSC"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 85,
+          "rank_within_horizon": 37,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:ALCN"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 38,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:DAPH"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 39,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:ETRS"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 40,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:RAKT"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 41,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:EAST"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 42,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:SUGR"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 43,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:WCDF"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 44,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:ELEC"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 45,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:MBSC"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 46,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:UEFM"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 47,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:EGAS"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 48,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:SCEM"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 49,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:VLMR"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 50,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:MICH"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 51,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:POUL"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 52,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:ZEOT"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 53,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:EHDR"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 54,
           "source_freshness_status": "live_observation_completed",
           "stock_symbol": "EGX:CANA"
         },
         {
           "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 55,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:MILS"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 56,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:CCRS"
+        },
+        {
+          "direction_bucket": "neutral_model_signal",
+          "rank_within_horizon": 57,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:EDFM"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 58,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:CCAP"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 59,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:ACGC"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 60,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:APSW"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 61,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:CIEB"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 62,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:SWDY"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 63,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:EGCH"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 64,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:COMI"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 65,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:ORWE"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 66,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:CEFM"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 67,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:NEDA"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 68,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:OIH"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 69,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:MASR"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 70,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:EFIC"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 71,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:GGCC"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 72,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:IRON"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 73,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:OCDI"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 74,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:ELSH"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 75,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:PRCL"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 76,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:SAUD"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 77,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:UNIT"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 78,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:ODIN"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 79,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:SKPC"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 80,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:ETEL"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 81,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:EXPA"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 82,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:AMOC"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 83,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:ABUK"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 84,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:RTVC"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 85,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:GMCI"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 86,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EGBE"
+          "stock_symbol": "EGX:HDBK"
         },
         {
           "direction_bucket": "negative_model_signal",
@@ -536,7 +536,7 @@
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 88,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:SUGR"
+          "stock_symbol": "EGX:EGBE"
         }
       ],
       "universe_count": 88
@@ -557,16 +557,16 @@
           "stock_symbol": "EGX:EDFM"
         },
         {
-          "direction_bucket": "neutral_model_signal",
+          "direction_bucket": "positive_model_signal",
           "rank_within_horizon": 3,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:MILS"
+          "stock_symbol": "EGX:ENGC"
         },
         {
           "direction_bucket": "neutral_model_signal",
           "rank_within_horizon": 4,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:WCDF"
+          "stock_symbol": "EGX:MILS"
         },
         {
           "direction_bucket": "negative_model_signal",
@@ -578,487 +578,487 @@
           "direction_bucket": "neutral_model_signal",
           "rank_within_horizon": 6,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:UEFM"
+          "stock_symbol": "EGX:WCDF"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 7,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:CEFM"
+          "stock_symbol": "EGX:GSSC"
         },
         {
           "direction_bucket": "neutral_model_signal",
           "rank_within_horizon": 8,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:JUFO"
+          "stock_symbol": "EGX:UEFM"
         },
         {
-          "direction_bucket": "negative_model_signal",
+          "direction_bucket": "positive_model_signal",
           "rank_within_horizon": 9,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:GSSC"
+          "stock_symbol": "EGX:JUFO"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 10,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:OIH"
+          "stock_symbol": "EGX:CEFM"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 11,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:PHDC"
+          "stock_symbol": "EGX:OIH"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 12,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:DAPH"
+          "stock_symbol": "EGX:CSAG"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 13,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:CRST"
+          "stock_symbol": "EGX:ZEOT"
         },
         {
-          "direction_bucket": "neutral_model_signal",
+          "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 14,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:RAKT"
+          "stock_symbol": "EGX:DAPH"
         },
         {
           "direction_bucket": "neutral_model_signal",
           "rank_within_horizon": 15,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:GGCC"
+          "stock_symbol": "EGX:RAKT"
         },
         {
-          "direction_bucket": "neutral_model_signal",
+          "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 16,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ENGC"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 17,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:MENA"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 18,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:CCAP"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 19,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:SPIN"
-        },
-        {
-          "direction_bucket": "neutral_model_signal",
-          "rank_within_horizon": 20,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:MASR"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 21,
           "source_freshness_status": "live_observation_completed",
           "stock_symbol": "EGX:ORHD"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 22,
+          "rank_within_horizon": 17,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:AIH"
+          "stock_symbol": "EGX:CRST"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 23,
+          "rank_within_horizon": 18,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:CSAG"
+          "stock_symbol": "EGX:MENA"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 24,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ZEOT"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 25,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EXPA"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 26,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ASPI"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 27,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EGBE"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 28,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:GBCO"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 29,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:CIEB"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 30,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ETRS"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 31,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ETEL"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 32,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ELSH"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 33,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:VLMR"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 34,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:AMOC"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 35,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:GMCI"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 36,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:MICH"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 37,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:SAUD"
-        },
-        {
-          "direction_bucket": "neutral_model_signal",
-          "rank_within_horizon": 38,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:POUL"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 39,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ALCN"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 40,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:SKPC"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 41,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:NEDA"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 42,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:SUGR"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 43,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:HELI"
-        },
-        {
-          "direction_bucket": "neutral_model_signal",
-          "rank_within_horizon": 44,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ABUK"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 45,
+          "rank_within_horizon": 19,
           "source_freshness_status": "live_observation_completed",
           "stock_symbol": "EGX:ELKA"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 46,
+          "rank_within_horizon": 20,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EPCO"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 47,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ECAP"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 48,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EGAL"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 49,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:IFAP"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 50,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:CCRS"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 51,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EGAS"
+          "stock_symbol": "EGX:EXPA"
         },
         {
           "direction_bucket": "neutral_model_signal",
-          "rank_within_horizon": 52,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:PHAR"
-        },
-        {
-          "direction_bucket": "neutral_model_signal",
-          "rank_within_horizon": 53,
+          "rank_within_horizon": 21,
           "source_freshness_status": "live_observation_completed",
           "stock_symbol": "EGX:MBSC"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 54,
+          "rank_within_horizon": 22,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:KABO"
+          "stock_symbol": "EGX:CIEB"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 55,
+          "rank_within_horizon": 23,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:UEGC"
+          "stock_symbol": "EGX:VLMR"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 56,
+          "rank_within_horizon": 24,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:TMGH"
+          "stock_symbol": "EGX:CCAP"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 57,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:SMFR"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 58,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:RTVC"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 59,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EAST"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 60,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EGCH"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 61,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:MFSC"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 62,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EFIC"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 63,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:HDBK"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 64,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EGTS"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 65,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ODIN"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 66,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:CANA"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 67,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:SWDY"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 68,
+          "rank_within_horizon": 25,
           "source_freshness_status": "live_observation_completed",
           "stock_symbol": "EGX:MPRC"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 69,
+          "rank_within_horizon": 26,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:PHDC"
+        },
+        {
+          "direction_bucket": "neutral_model_signal",
+          "rank_within_horizon": 27,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:EGAL"
+        },
+        {
+          "direction_bucket": "neutral_model_signal",
+          "rank_within_horizon": 28,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:MFSC"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 29,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:MASR"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 30,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:ELSH"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 31,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:EPCO"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 32,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:EGBE"
+        },
+        {
+          "direction_bucket": "neutral_model_signal",
+          "rank_within_horizon": 33,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:POUL"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 34,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:ECAP"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 35,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:ALCN"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 36,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:ETRS"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 37,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:HELI"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 38,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:UEGC"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 39,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:TMGH"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 40,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:EGCH"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 41,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:EGTS"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 42,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:SAUD"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 43,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:GGCC"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 44,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:CCRS"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 45,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:SVCE"
+        },
+        {
+          "direction_bucket": "neutral_model_signal",
+          "rank_within_horizon": 46,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:PHAR"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 47,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:ABUK"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 48,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:MICH"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 49,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:GBCO"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 50,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:RTVC"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 51,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:SPIN"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 52,
           "source_freshness_status": "live_observation_completed",
           "stock_symbol": "EGX:UNIT"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 70,
+          "rank_within_horizon": 53,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:PRCL"
+          "stock_symbol": "EGX:EGAS"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 71,
+          "rank_within_horizon": 54,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ORWE"
+          "stock_symbol": "EGX:CANA"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 72,
+          "rank_within_horizon": 55,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:SCEM"
+          "stock_symbol": "EGX:HDBK"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 73,
+          "rank_within_horizon": 56,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:SVCE"
+          "stock_symbol": "EGX:EFIC"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 74,
+          "rank_within_horizon": 57,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:RAYA"
+          "stock_symbol": "EGX:EAST"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 75,
+          "rank_within_horizon": 58,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:COMI"
+          "stock_symbol": "EGX:KABO"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 76,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:OCDI"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 77,
+          "rank_within_horizon": 59,
           "source_freshness_status": "live_observation_completed",
           "stock_symbol": "EGX:ADIB"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 78,
+          "rank_within_horizon": 60,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ACGC"
+          "stock_symbol": "EGX:AIH"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 79,
+          "rank_within_horizon": 61,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:ETEL"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 62,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:ASPI"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 63,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:AMOC"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 64,
           "source_freshness_status": "live_observation_completed",
           "stock_symbol": "EGX:HRHO"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 80,
+          "rank_within_horizon": 65,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:APSW"
+          "stock_symbol": "EGX:AMER"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 81,
+          "rank_within_horizon": 66,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:OCDI"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 67,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:RAYA"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 68,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:SKPC"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 69,
           "source_freshness_status": "live_observation_completed",
           "stock_symbol": "EGX:QNBE"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 82,
+          "rank_within_horizon": 70,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:SDTI"
+          "stock_symbol": "EGX:GMCI"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 83,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ELEC"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 84,
+          "rank_within_horizon": 71,
           "source_freshness_status": "live_observation_completed",
           "stock_symbol": "EGX:IRON"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 85,
+          "rank_within_horizon": 72,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:SWDY"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 73,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:ACGC"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 74,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:SMFR"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 75,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:ODIN"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 76,
           "source_freshness_status": "live_observation_completed",
           "stock_symbol": "EGX:AFDI"
         },
         {
           "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 77,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:NEDA"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 78,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:ORWE"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 79,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:PRCL"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 80,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:SCEM"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 81,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:IFAP"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 82,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:COMI"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 83,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:ASCM"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 84,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:APSW"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 85,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:SDTI"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 86,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:AMER"
+          "stock_symbol": "EGX:ELEC"
         },
         {
           "direction_bucket": "negative_model_signal",
@@ -1070,7 +1070,7 @@
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 88,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ASCM"
+          "stock_symbol": "EGX:SUGR"
         }
       ],
       "universe_count": 88
@@ -1079,70 +1079,70 @@
       "horizon": "3",
       "signals": [
         {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 1,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:PHAR"
-        },
-        {
           "direction_bucket": "neutral_model_signal",
-          "rank_within_horizon": 2,
+          "rank_within_horizon": 1,
           "source_freshness_status": "live_observation_completed",
           "stock_symbol": "EGX:JUFO"
         },
         {
           "direction_bucket": "neutral_model_signal",
-          "rank_within_horizon": 3,
+          "rank_within_horizon": 2,
           "source_freshness_status": "live_observation_completed",
           "stock_symbol": "EGX:COSG"
         },
         {
           "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 3,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:COMI"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 4,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:RAKT"
-        },
-        {
-          "direction_bucket": "neutral_model_signal",
-          "rank_within_horizon": 5,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EDFM"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 6,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ENGC"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 7,
           "source_freshness_status": "live_observation_completed",
           "stock_symbol": "EGX:MILS"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 8,
+          "rank_within_horizon": 5,
           "source_freshness_status": "live_observation_completed",
           "stock_symbol": "EGX:VLMR"
         },
         {
           "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 6,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:EGAL"
+        },
+        {
+          "direction_bucket": "neutral_model_signal",
+          "rank_within_horizon": 7,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:EDFM"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 8,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:SWDY"
+        },
+        {
+          "direction_bucket": "neutral_model_signal",
           "rank_within_horizon": 9,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:MBSC"
+          "stock_symbol": "EGX:ENGC"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 10,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:QNBE"
+          "stock_symbol": "EGX:RAKT"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 11,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:COMI"
+          "stock_symbol": "EGX:OIH"
         },
         {
           "direction_bucket": "neutral_model_signal",
@@ -1154,289 +1154,289 @@
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 13,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:UEFM"
+          "stock_symbol": "EGX:ALCN"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 14,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:OIH"
+          "stock_symbol": "EGX:PHAR"
         },
         {
-          "direction_bucket": "negative_model_signal",
+          "direction_bucket": "neutral_model_signal",
           "rank_within_horizon": 15,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EGAL"
+          "stock_symbol": "EGX:MBSC"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 16,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:SVCE"
+          "stock_symbol": "EGX:GBCO"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 17,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:GGCC"
+          "stock_symbol": "EGX:UEFM"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 18,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:GBCO"
+          "stock_symbol": "EGX:AMOC"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 19,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:POUL"
+          "stock_symbol": "EGX:DAPH"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 20,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EGBE"
+          "stock_symbol": "EGX:GGCC"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 21,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:NEDA"
+          "stock_symbol": "EGX:GSSC"
         },
         {
-          "direction_bucket": "negative_model_signal",
+          "direction_bucket": "neutral_model_signal",
           "rank_within_horizon": 22,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:SWDY"
+          "stock_symbol": "EGX:POUL"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 23,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:IFAP"
+          "stock_symbol": "EGX:CIEB"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 24,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:CEFM"
+          "stock_symbol": "EGX:SKPC"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 25,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:CIEB"
+          "stock_symbol": "EGX:CEFM"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 26,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ALCN"
+          "stock_symbol": "EGX:ODIN"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 27,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:PHDC"
+          "stock_symbol": "EGX:QNBE"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 28,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ADIB"
+          "stock_symbol": "EGX:EXPA"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 29,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EXPA"
+          "stock_symbol": "EGX:PHDC"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 30,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:MFSC"
+          "stock_symbol": "EGX:IFAP"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 31,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EFIC"
+          "stock_symbol": "EGX:MFSC"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 32,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:OCDI"
+          "stock_symbol": "EGX:ORWE"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 33,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:DAPH"
+          "stock_symbol": "EGX:ORHD"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 34,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:MASR"
+          "stock_symbol": "EGX:ETEL"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 35,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:GSSC"
+          "stock_symbol": "EGX:ADIB"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 36,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:PRCL"
+          "stock_symbol": "EGX:EFIC"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 37,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ORHD"
+          "stock_symbol": "EGX:PRCL"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 38,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:CANA"
+          "stock_symbol": "EGX:HELI"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 39,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:HELI"
+          "stock_symbol": "EGX:TMGH"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 40,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:SCEM"
+          "stock_symbol": "EGX:EGBE"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 41,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ODIN"
+          "stock_symbol": "EGX:HDBK"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 42,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ETEL"
+          "stock_symbol": "EGX:ELSH"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 43,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:SAUD"
+          "stock_symbol": "EGX:CANA"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 44,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ABUK"
+          "stock_symbol": "EGX:MICH"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 45,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ELEC"
+          "stock_symbol": "EGX:NEDA"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 46,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:UNIT"
+          "stock_symbol": "EGX:MASR"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 47,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:AMOC"
+          "stock_symbol": "EGX:IRON"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 48,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EAST"
+          "stock_symbol": "EGX:ELEC"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 49,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:SKPC"
+          "stock_symbol": "EGX:SVCE"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 50,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ECAP"
+          "stock_symbol": "EGX:SCEM"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 51,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:IRON"
+          "stock_symbol": "EGX:SAUD"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 52,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:MICH"
+          "stock_symbol": "EGX:ECAP"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 53,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ORWE"
+          "stock_symbol": "EGX:CCAP"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 54,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EGAS"
+          "stock_symbol": "EGX:ABUK"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 55,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:HDBK"
+          "stock_symbol": "EGX:OCDI"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 56,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:SUGR"
+          "stock_symbol": "EGX:UNIT"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 57,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ELSH"
+          "stock_symbol": "EGX:EAST"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 58,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:TMGH"
+          "stock_symbol": "EGX:EHDR"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 59,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:CCAP"
+          "stock_symbol": "EGX:EGAS"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 60,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ACGC"
+          "stock_symbol": "EGX:SUGR"
         },
         {
           "direction_bucket": "negative_model_signal",
@@ -1448,13 +1448,13 @@
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 62,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EHDR"
+          "stock_symbol": "EGX:ASPI"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 63,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ASPI"
+          "stock_symbol": "EGX:RAYA"
         },
         {
           "direction_bucket": "negative_model_signal",
@@ -1466,25 +1466,25 @@
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 65,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ETRS"
+          "stock_symbol": "EGX:CRST"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 66,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:RAYA"
+          "stock_symbol": "EGX:ZEOT"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 67,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:MPRC"
+          "stock_symbol": "EGX:RTVC"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 68,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:RTVC"
+          "stock_symbol": "EGX:EPCO"
         },
         {
           "direction_bucket": "negative_model_signal",
@@ -1496,31 +1496,31 @@
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 70,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:CRST"
+          "stock_symbol": "EGX:MPRC"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 71,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EPCO"
+          "stock_symbol": "EGX:ETRS"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 72,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:CSAG"
+          "stock_symbol": "EGX:ASCM"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 73,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:SPIN"
+          "stock_symbol": "EGX:HRHO"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 74,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ASCM"
+          "stock_symbol": "EGX:ELKA"
         },
         {
           "direction_bucket": "negative_model_signal",
@@ -1532,7 +1532,7 @@
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 76,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ELKA"
+          "stock_symbol": "EGX:ACGC"
         },
         {
           "direction_bucket": "negative_model_signal",
@@ -1544,67 +1544,67 @@
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 78,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:HRHO"
+          "stock_symbol": "EGX:CSAG"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 79,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:CCRS"
+          "stock_symbol": "EGX:APSW"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 80,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:COPR"
+          "stock_symbol": "EGX:SPIN"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 81,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:AFDI"
+          "stock_symbol": "EGX:SDTI"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 82,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:GMCI"
+          "stock_symbol": "EGX:AMER"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 83,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:AMER"
+          "stock_symbol": "EGX:CCRS"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 84,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ZEOT"
+          "stock_symbol": "EGX:AFDI"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 85,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:AIH"
+          "stock_symbol": "EGX:KABO"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 86,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:APSW"
+          "stock_symbol": "EGX:GMCI"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 87,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:KABO"
+          "stock_symbol": "EGX:COPR"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 88,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:SDTI"
+          "stock_symbol": "EGX:AIH"
         }
       ],
       "universe_count": 88
@@ -1613,16 +1613,16 @@
       "horizon": "5",
       "signals": [
         {
-          "direction_bucket": "neutral_model_signal",
+          "direction_bucket": "positive_model_signal",
           "rank_within_horizon": 1,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:JUFO"
+          "stock_symbol": "EGX:COSG"
         },
         {
-          "direction_bucket": "neutral_model_signal",
+          "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 2,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:COSG"
+          "stock_symbol": "EGX:ELKA"
         },
         {
           "direction_bucket": "neutral_model_signal",
@@ -1634,25 +1634,25 @@
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 4,
           "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:MILS"
+        },
+        {
+          "direction_bucket": "neutral_model_signal",
+          "rank_within_horizon": 5,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:JUFO"
+        },
+        {
+          "direction_bucket": "neutral_model_signal",
+          "rank_within_horizon": 6,
+          "source_freshness_status": "live_observation_completed",
           "stock_symbol": "EGX:POUL"
         },
         {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 5,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ELKA"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 6,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:MBSC"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
+          "direction_bucket": "neutral_model_signal",
           "rank_within_horizon": 7,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:MILS"
+          "stock_symbol": "EGX:MBSC"
         },
         {
           "direction_bucket": "negative_model_signal",
@@ -1670,151 +1670,151 @@
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 10,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:CEFM"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 11,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:OIH"
-        },
-        {
-          "direction_bucket": "neutral_model_signal",
-          "rank_within_horizon": 12,
-          "source_freshness_status": "live_observation_completed",
           "stock_symbol": "EGX:UEFM"
         },
         {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 13,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:GSSC"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 14,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:PHAR"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 15,
+          "direction_bucket": "neutral_model_signal",
+          "rank_within_horizon": 11,
           "source_freshness_status": "live_observation_completed",
           "stock_symbol": "EGX:ENGC"
         },
         {
           "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 12,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:GSSC"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 13,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:CEFM"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 14,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:OIH"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 15,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:PHAR"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 16,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ABUK"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 17,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EGBE"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 18,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:CANA"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 19,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:MFSC"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 20,
           "source_freshness_status": "live_observation_completed",
           "stock_symbol": "EGX:DAPH"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 21,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ORHD"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 22,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EGAS"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 23,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ALCN"
-        },
-        {
-          "direction_bucket": "neutral_model_signal",
-          "rank_within_horizon": 24,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:RAKT"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 25,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EHDR"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 26,
+          "rank_within_horizon": 17,
           "source_freshness_status": "live_observation_completed",
           "stock_symbol": "EGX:GBCO"
         },
         {
           "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 18,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:CRST"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 19,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:ADIB"
+        },
+        {
+          "direction_bucket": "neutral_model_signal",
+          "rank_within_horizon": 20,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:MFSC"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 21,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:ABUK"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 22,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:ORHD"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 23,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:EGBE"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 24,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:EGAS"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 25,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:ALCN"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 26,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:CIEB"
+        },
+        {
+          "direction_bucket": "neutral_model_signal",
           "rank_within_horizon": 27,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EXPA"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 28,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:SCEM"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 29,
           "source_freshness_status": "live_observation_completed",
           "stock_symbol": "EGX:EGAL"
         },
         {
           "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 30,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:PRCL"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 31,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:PHDC"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 32,
-          "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:SWDY"
-        },
-        {
-          "direction_bucket": "negative_model_signal",
-          "rank_within_horizon": 33,
+          "rank_within_horizon": 28,
           "source_freshness_status": "live_observation_completed",
           "stock_symbol": "EGX:NEDA"
         },
         {
           "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 29,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:PRCL"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 30,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:EXPA"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 31,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:EHDR"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 32,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:RAKT"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
+          "rank_within_horizon": 33,
+          "source_freshness_status": "live_observation_completed",
+          "stock_symbol": "EGX:RAYA"
+        },
+        {
+          "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 34,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:UNIT"
+          "stock_symbol": "EGX:EAST"
         },
         {
           "direction_bucket": "negative_model_signal",
@@ -1826,61 +1826,61 @@
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 36,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EPCO"
+          "stock_symbol": "EGX:HDBK"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 37,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:RTVC"
+          "stock_symbol": "EGX:UNIT"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 38,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EAST"
+          "stock_symbol": "EGX:RTVC"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 39,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:RAYA"
+          "stock_symbol": "EGX:EPCO"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 40,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:SUGR"
+          "stock_symbol": "EGX:MASR"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 41,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:CRST"
+          "stock_symbol": "EGX:PHDC"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 42,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:MASR"
+          "stock_symbol": "EGX:SWDY"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 43,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:HDBK"
+          "stock_symbol": "EGX:CANA"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 44,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:CIEB"
+          "stock_symbol": "EGX:GGCC"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 45,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ADIB"
+          "stock_symbol": "EGX:SCEM"
         },
         {
           "direction_bucket": "negative_model_signal",
@@ -1892,97 +1892,97 @@
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 47,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EGTS"
+          "stock_symbol": "EGX:GMCI"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 48,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:SPIN"
+          "stock_symbol": "EGX:AMOC"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 49,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:COMI"
+          "stock_symbol": "EGX:EGTS"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 50,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:CSAG"
+          "stock_symbol": "EGX:SVCE"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 51,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ETEL"
+          "stock_symbol": "EGX:COMI"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 52,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:AMOC"
+          "stock_symbol": "EGX:SUGR"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 53,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:VLMR"
+          "stock_symbol": "EGX:ELSH"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 54,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:OCDI"
+          "stock_symbol": "EGX:CSAG"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 55,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ELSH"
+          "stock_symbol": "EGX:VLMR"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 56,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:MPRC"
+          "stock_symbol": "EGX:IFAP"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 57,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:CCAP"
+          "stock_symbol": "EGX:HRHO"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 58,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:GGCC"
+          "stock_symbol": "EGX:TMGH"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 59,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ASPI"
+          "stock_symbol": "EGX:OCDI"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 60,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:SVCE"
+          "stock_symbol": "EGX:ETEL"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 61,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:MENA"
+          "stock_symbol": "EGX:CCAP"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 62,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:GMCI"
+          "stock_symbol": "EGX:HELI"
         },
         {
           "direction_bucket": "negative_model_signal",
@@ -1994,37 +1994,37 @@
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 64,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ORWE"
+          "stock_symbol": "EGX:SPIN"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 65,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:HRHO"
+          "stock_symbol": "EGX:ETRS"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 66,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EFIC"
+          "stock_symbol": "EGX:ZEOT"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 67,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:HELI"
+          "stock_symbol": "EGX:ORWE"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 68,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:TMGH"
+          "stock_symbol": "EGX:EFIC"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 69,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ZEOT"
+          "stock_symbol": "EGX:MPRC"
         },
         {
           "direction_bucket": "negative_model_signal",
@@ -2036,13 +2036,13 @@
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 71,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:IFAP"
+          "stock_symbol": "EGX:UEGC"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 72,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:SKPC"
+          "stock_symbol": "EGX:EGCH"
         },
         {
           "direction_bucket": "negative_model_signal",
@@ -2054,73 +2054,73 @@
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 74,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ETRS"
+          "stock_symbol": "EGX:SKPC"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 75,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:COPR"
+          "stock_symbol": "EGX:MENA"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 76,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:EGCH"
+          "stock_symbol": "EGX:APSW"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 77,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:CCRS"
+          "stock_symbol": "EGX:AIH"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 78,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:UEGC"
+          "stock_symbol": "EGX:ODIN"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 79,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:AIH"
+          "stock_symbol": "EGX:ACGC"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 80,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:APSW"
+          "stock_symbol": "EGX:CCRS"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 81,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ODIN"
+          "stock_symbol": "EGX:ASPI"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 82,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ACGC"
+          "stock_symbol": "EGX:AMER"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 83,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:AMER"
+          "stock_symbol": "EGX:COPR"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 84,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:ASCM"
+          "stock_symbol": "EGX:AFDI"
         },
         {
           "direction_bucket": "negative_model_signal",
           "rank_within_horizon": 85,
           "source_freshness_status": "live_observation_completed",
-          "stock_symbol": "EGX:AFDI"
+          "stock_symbol": "EGX:ASCM"
         },
         {
           "direction_bucket": "negative_model_signal",
@@ -2145,8 +2145,8 @@
     }
   },
   "integrity": {
-    "public_content_hash": "sha256:a4d5a94e01b5cb5964cd371ed33ab6f19802f0c440154ad91dc7301b6bc4512a",
-    "public_wire_hash": "sha256:67e3c3c722407ef146832ba32b7929d35cfb3920e23803448a7393b83f4ee7f9"
+    "public_content_hash": "sha256:da9b98de9392444607306dbe850c570998c3a3e85e9da2bdfdd1428943a74683",
+    "public_wire_hash": "sha256:d29c74b67c6716b492333b421eea6d257a3a625bb05e49ed26c4bda5fa8fffd9"
   },
   "primary_horizon": "5",
   "record_origin": "live",
@@ -2183,11 +2183,11 @@
     "live_validation": {
       "by_horizon": {
         "1": {
-          "live_mean_rank_ic": -0.06658253875877462,
+          "live_mean_rank_ic": -0.06050097927066172,
           "live_metrics_ready": true,
-          "live_top_bottom_spread_return": -0.005769042805680362,
-          "matured_outcomes": 6615,
-          "matured_prediction_days": 75
+          "live_top_bottom_spread_return": -0.005958510918628592,
+          "matured_outcomes": 6702,
+          "matured_prediction_days": 76
         },
         "10": {
           "live_mean_rank_ic": 0.1669885415431972,
@@ -2212,10 +2212,10 @@
         }
       },
       "governance_threshold_days": 60,
-      "pending_outcomes": 2202,
-      "scored_prediction_days": 75,
+      "pending_outcomes": 2467,
+      "scored_prediction_days": 76,
       "status": "live_evidence_active",
-      "total_matured_outcomes": 25122
+      "total_matured_outcomes": 25209
     },
     "system_scale": {
       "heldout_test_dates": 906,
@@ -2229,16 +2229,16 @@
   "signal_name": "EGX /Alpha signal",
   "signals": [
     {
-      "direction_bucket": "neutral_model_signal",
+      "direction_bucket": "positive_model_signal",
       "rank_within_horizon": 1,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:JUFO"
+      "stock_symbol": "EGX:COSG"
     },
     {
-      "direction_bucket": "neutral_model_signal",
+      "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 2,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:COSG"
+      "stock_symbol": "EGX:ELKA"
     },
     {
       "direction_bucket": "neutral_model_signal",
@@ -2250,25 +2250,25 @@
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 4,
       "source_freshness_status": "live_observation_completed",
+      "stock_symbol": "EGX:MILS"
+    },
+    {
+      "direction_bucket": "neutral_model_signal",
+      "rank_within_horizon": 5,
+      "source_freshness_status": "live_observation_completed",
+      "stock_symbol": "EGX:JUFO"
+    },
+    {
+      "direction_bucket": "neutral_model_signal",
+      "rank_within_horizon": 6,
+      "source_freshness_status": "live_observation_completed",
       "stock_symbol": "EGX:POUL"
     },
     {
-      "direction_bucket": "negative_model_signal",
-      "rank_within_horizon": 5,
-      "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:ELKA"
-    },
-    {
-      "direction_bucket": "negative_model_signal",
-      "rank_within_horizon": 6,
-      "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:MBSC"
-    },
-    {
-      "direction_bucket": "negative_model_signal",
+      "direction_bucket": "neutral_model_signal",
       "rank_within_horizon": 7,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:MILS"
+      "stock_symbol": "EGX:MBSC"
     },
     {
       "direction_bucket": "negative_model_signal",
@@ -2286,151 +2286,151 @@
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 10,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:CEFM"
-    },
-    {
-      "direction_bucket": "negative_model_signal",
-      "rank_within_horizon": 11,
-      "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:OIH"
-    },
-    {
-      "direction_bucket": "neutral_model_signal",
-      "rank_within_horizon": 12,
-      "source_freshness_status": "live_observation_completed",
       "stock_symbol": "EGX:UEFM"
     },
     {
-      "direction_bucket": "negative_model_signal",
-      "rank_within_horizon": 13,
-      "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:GSSC"
-    },
-    {
-      "direction_bucket": "negative_model_signal",
-      "rank_within_horizon": 14,
-      "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:PHAR"
-    },
-    {
-      "direction_bucket": "negative_model_signal",
-      "rank_within_horizon": 15,
+      "direction_bucket": "neutral_model_signal",
+      "rank_within_horizon": 11,
       "source_freshness_status": "live_observation_completed",
       "stock_symbol": "EGX:ENGC"
     },
     {
       "direction_bucket": "negative_model_signal",
+      "rank_within_horizon": 12,
+      "source_freshness_status": "live_observation_completed",
+      "stock_symbol": "EGX:GSSC"
+    },
+    {
+      "direction_bucket": "negative_model_signal",
+      "rank_within_horizon": 13,
+      "source_freshness_status": "live_observation_completed",
+      "stock_symbol": "EGX:CEFM"
+    },
+    {
+      "direction_bucket": "negative_model_signal",
+      "rank_within_horizon": 14,
+      "source_freshness_status": "live_observation_completed",
+      "stock_symbol": "EGX:OIH"
+    },
+    {
+      "direction_bucket": "negative_model_signal",
+      "rank_within_horizon": 15,
+      "source_freshness_status": "live_observation_completed",
+      "stock_symbol": "EGX:PHAR"
+    },
+    {
+      "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 16,
-      "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:ABUK"
-    },
-    {
-      "direction_bucket": "negative_model_signal",
-      "rank_within_horizon": 17,
-      "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:EGBE"
-    },
-    {
-      "direction_bucket": "negative_model_signal",
-      "rank_within_horizon": 18,
-      "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:CANA"
-    },
-    {
-      "direction_bucket": "negative_model_signal",
-      "rank_within_horizon": 19,
-      "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:MFSC"
-    },
-    {
-      "direction_bucket": "negative_model_signal",
-      "rank_within_horizon": 20,
       "source_freshness_status": "live_observation_completed",
       "stock_symbol": "EGX:DAPH"
     },
     {
       "direction_bucket": "negative_model_signal",
-      "rank_within_horizon": 21,
-      "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:ORHD"
-    },
-    {
-      "direction_bucket": "negative_model_signal",
-      "rank_within_horizon": 22,
-      "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:EGAS"
-    },
-    {
-      "direction_bucket": "negative_model_signal",
-      "rank_within_horizon": 23,
-      "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:ALCN"
-    },
-    {
-      "direction_bucket": "neutral_model_signal",
-      "rank_within_horizon": 24,
-      "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:RAKT"
-    },
-    {
-      "direction_bucket": "negative_model_signal",
-      "rank_within_horizon": 25,
-      "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:EHDR"
-    },
-    {
-      "direction_bucket": "negative_model_signal",
-      "rank_within_horizon": 26,
+      "rank_within_horizon": 17,
       "source_freshness_status": "live_observation_completed",
       "stock_symbol": "EGX:GBCO"
     },
     {
       "direction_bucket": "negative_model_signal",
+      "rank_within_horizon": 18,
+      "source_freshness_status": "live_observation_completed",
+      "stock_symbol": "EGX:CRST"
+    },
+    {
+      "direction_bucket": "negative_model_signal",
+      "rank_within_horizon": 19,
+      "source_freshness_status": "live_observation_completed",
+      "stock_symbol": "EGX:ADIB"
+    },
+    {
+      "direction_bucket": "neutral_model_signal",
+      "rank_within_horizon": 20,
+      "source_freshness_status": "live_observation_completed",
+      "stock_symbol": "EGX:MFSC"
+    },
+    {
+      "direction_bucket": "negative_model_signal",
+      "rank_within_horizon": 21,
+      "source_freshness_status": "live_observation_completed",
+      "stock_symbol": "EGX:ABUK"
+    },
+    {
+      "direction_bucket": "negative_model_signal",
+      "rank_within_horizon": 22,
+      "source_freshness_status": "live_observation_completed",
+      "stock_symbol": "EGX:ORHD"
+    },
+    {
+      "direction_bucket": "negative_model_signal",
+      "rank_within_horizon": 23,
+      "source_freshness_status": "live_observation_completed",
+      "stock_symbol": "EGX:EGBE"
+    },
+    {
+      "direction_bucket": "negative_model_signal",
+      "rank_within_horizon": 24,
+      "source_freshness_status": "live_observation_completed",
+      "stock_symbol": "EGX:EGAS"
+    },
+    {
+      "direction_bucket": "negative_model_signal",
+      "rank_within_horizon": 25,
+      "source_freshness_status": "live_observation_completed",
+      "stock_symbol": "EGX:ALCN"
+    },
+    {
+      "direction_bucket": "negative_model_signal",
+      "rank_within_horizon": 26,
+      "source_freshness_status": "live_observation_completed",
+      "stock_symbol": "EGX:CIEB"
+    },
+    {
+      "direction_bucket": "neutral_model_signal",
       "rank_within_horizon": 27,
-      "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:EXPA"
-    },
-    {
-      "direction_bucket": "negative_model_signal",
-      "rank_within_horizon": 28,
-      "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:SCEM"
-    },
-    {
-      "direction_bucket": "negative_model_signal",
-      "rank_within_horizon": 29,
       "source_freshness_status": "live_observation_completed",
       "stock_symbol": "EGX:EGAL"
     },
     {
       "direction_bucket": "negative_model_signal",
-      "rank_within_horizon": 30,
-      "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:PRCL"
-    },
-    {
-      "direction_bucket": "negative_model_signal",
-      "rank_within_horizon": 31,
-      "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:PHDC"
-    },
-    {
-      "direction_bucket": "negative_model_signal",
-      "rank_within_horizon": 32,
-      "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:SWDY"
-    },
-    {
-      "direction_bucket": "negative_model_signal",
-      "rank_within_horizon": 33,
+      "rank_within_horizon": 28,
       "source_freshness_status": "live_observation_completed",
       "stock_symbol": "EGX:NEDA"
     },
     {
       "direction_bucket": "negative_model_signal",
+      "rank_within_horizon": 29,
+      "source_freshness_status": "live_observation_completed",
+      "stock_symbol": "EGX:PRCL"
+    },
+    {
+      "direction_bucket": "negative_model_signal",
+      "rank_within_horizon": 30,
+      "source_freshness_status": "live_observation_completed",
+      "stock_symbol": "EGX:EXPA"
+    },
+    {
+      "direction_bucket": "negative_model_signal",
+      "rank_within_horizon": 31,
+      "source_freshness_status": "live_observation_completed",
+      "stock_symbol": "EGX:EHDR"
+    },
+    {
+      "direction_bucket": "negative_model_signal",
+      "rank_within_horizon": 32,
+      "source_freshness_status": "live_observation_completed",
+      "stock_symbol": "EGX:RAKT"
+    },
+    {
+      "direction_bucket": "negative_model_signal",
+      "rank_within_horizon": 33,
+      "source_freshness_status": "live_observation_completed",
+      "stock_symbol": "EGX:RAYA"
+    },
+    {
+      "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 34,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:UNIT"
+      "stock_symbol": "EGX:EAST"
     },
     {
       "direction_bucket": "negative_model_signal",
@@ -2442,61 +2442,61 @@
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 36,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:EPCO"
+      "stock_symbol": "EGX:HDBK"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 37,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:RTVC"
+      "stock_symbol": "EGX:UNIT"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 38,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:EAST"
+      "stock_symbol": "EGX:RTVC"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 39,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:RAYA"
+      "stock_symbol": "EGX:EPCO"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 40,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:SUGR"
+      "stock_symbol": "EGX:MASR"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 41,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:CRST"
+      "stock_symbol": "EGX:PHDC"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 42,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:MASR"
+      "stock_symbol": "EGX:SWDY"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 43,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:HDBK"
+      "stock_symbol": "EGX:CANA"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 44,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:CIEB"
+      "stock_symbol": "EGX:GGCC"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 45,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:ADIB"
+      "stock_symbol": "EGX:SCEM"
     },
     {
       "direction_bucket": "negative_model_signal",
@@ -2508,97 +2508,97 @@
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 47,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:EGTS"
+      "stock_symbol": "EGX:GMCI"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 48,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:SPIN"
+      "stock_symbol": "EGX:AMOC"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 49,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:COMI"
+      "stock_symbol": "EGX:EGTS"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 50,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:CSAG"
+      "stock_symbol": "EGX:SVCE"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 51,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:ETEL"
+      "stock_symbol": "EGX:COMI"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 52,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:AMOC"
+      "stock_symbol": "EGX:SUGR"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 53,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:VLMR"
+      "stock_symbol": "EGX:ELSH"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 54,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:OCDI"
+      "stock_symbol": "EGX:CSAG"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 55,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:ELSH"
+      "stock_symbol": "EGX:VLMR"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 56,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:MPRC"
+      "stock_symbol": "EGX:IFAP"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 57,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:CCAP"
+      "stock_symbol": "EGX:HRHO"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 58,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:GGCC"
+      "stock_symbol": "EGX:TMGH"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 59,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:ASPI"
+      "stock_symbol": "EGX:OCDI"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 60,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:SVCE"
+      "stock_symbol": "EGX:ETEL"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 61,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:MENA"
+      "stock_symbol": "EGX:CCAP"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 62,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:GMCI"
+      "stock_symbol": "EGX:HELI"
     },
     {
       "direction_bucket": "negative_model_signal",
@@ -2610,37 +2610,37 @@
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 64,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:ORWE"
+      "stock_symbol": "EGX:SPIN"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 65,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:HRHO"
+      "stock_symbol": "EGX:ETRS"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 66,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:EFIC"
+      "stock_symbol": "EGX:ZEOT"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 67,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:HELI"
+      "stock_symbol": "EGX:ORWE"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 68,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:TMGH"
+      "stock_symbol": "EGX:EFIC"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 69,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:ZEOT"
+      "stock_symbol": "EGX:MPRC"
     },
     {
       "direction_bucket": "negative_model_signal",
@@ -2652,13 +2652,13 @@
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 71,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:IFAP"
+      "stock_symbol": "EGX:UEGC"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 72,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:SKPC"
+      "stock_symbol": "EGX:EGCH"
     },
     {
       "direction_bucket": "negative_model_signal",
@@ -2670,73 +2670,73 @@
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 74,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:ETRS"
+      "stock_symbol": "EGX:SKPC"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 75,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:COPR"
+      "stock_symbol": "EGX:MENA"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 76,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:EGCH"
+      "stock_symbol": "EGX:APSW"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 77,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:CCRS"
+      "stock_symbol": "EGX:AIH"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 78,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:UEGC"
+      "stock_symbol": "EGX:ODIN"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 79,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:AIH"
+      "stock_symbol": "EGX:ACGC"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 80,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:APSW"
+      "stock_symbol": "EGX:CCRS"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 81,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:ODIN"
+      "stock_symbol": "EGX:ASPI"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 82,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:ACGC"
+      "stock_symbol": "EGX:AMER"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 83,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:AMER"
+      "stock_symbol": "EGX:COPR"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 84,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:ASCM"
+      "stock_symbol": "EGX:AFDI"
     },
     {
       "direction_bucket": "negative_model_signal",
       "rank_within_horizon": 85,
       "source_freshness_status": "live_observation_completed",
-      "stock_symbol": "EGX:AFDI"
+      "stock_symbol": "EGX:ASCM"
     },
     {
       "direction_bucket": "negative_model_signal",
@@ -2757,6 +2757,6 @@
       "stock_symbol": "EGX:IRON"
     }
   ],
-  "trading_date": "2026-12-03",
+  "trading_date": "2026-12-06",
   "universe_count": 88
 }
